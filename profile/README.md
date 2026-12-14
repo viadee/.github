@@ -6,11 +6,11 @@ Our offices in Münster, Cologne, Dortmund, and in Hannover anchor us in the wes
 We value individuality and encourage every team member to contribute their expertise and ideas. Knowledge sharing is part of our DNA: we organize regular [events](https://www.viadee.de/events/), an online IT Conference calles [NAVIGATE Kongress](https://navigate-kongress.de/) and offer [seminars](https://www.viadee.de/seminare/) to foster continuous learning and exchange.
 
 ## What Drives Us
-We are passionate about technology and methods that create real value. Our teams work in agile environments, leveraging modern Java and cloud technologies (Spring Boot, Quarkus, Micronaut, REST, and more), but we remain open to whatever fits best—be it Python, R, or established standards.
+We are passionate about technology and methods that create real value. Our teams work in agile environments, leveraging Java and cloud technologies (Spring Boot, Quarkus, Micronaut, REST, and more), but we remain open to whatever fits best—be it Python, R, or established standards.
 
 Open source is a cornerstone of our work. We actively contribute to the community, especially in the BPMN (Business Process Model and Notation) space. Check out our [BPMN Modeler for Confluence](https://marketplace.atlassian.com/apps/1219284/bpmn-modeler-enterprise) and other projects here on GitHub.
 
-We are also highly active in the field of Data & AI, supporting our clients with expertise in data engineering, analytics, machine learning, and artificial intelligence. Our teams develop innovative solutions that turn data into actionable insights and enable organizations to make data-driven decisions.
+We are also highly active in the field of Data & AI, supporting our clients with expertise from data engineering, analytics, machine learning, and artificial intelligence to AI software factories and LLM based knowledge mangement. Our teams develop innovative solutions that turn data into actionable insights and enable organizations to make data-driven decisions.
 
 We also develop innovative tools for test and UX automation, supporting robust software quality across platforms.
 
@@ -34,4 +34,4 @@ Are you passionate about IT, eager to learn, and value authentic teamwork? Since
 - Cloud Architectures & Platforms
 - IT Security
 
-Discover our benefits and current job openings at ([https://www.viadee.de/karriere](https://www.viadee.de/karriere/).
+Discover our benefits and current job openings at [https://www.viadee.de/karriere](https://www.viadee.de/karriere/).
